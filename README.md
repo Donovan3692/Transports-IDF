@@ -7,7 +7,7 @@ notifications push pour les alertes de trafic.
 ## Avant de compiler
 
 Ce projet ne contient aucun secret : la clé de l'API PRIM reste côté
-serveur (voir le dépôt `apns-server` séparé), et l'app ne parle qu'à ton
+serveur (voir le dépôt `transports-idf-server` séparé), et l'app ne parle qu'à ton
 propre serveur.
 
 1. **Team ID / signature** : dans `Transports IDF.xcodeproj`, remplace
