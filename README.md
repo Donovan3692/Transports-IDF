@@ -4,6 +4,8 @@ App iOS (SwiftUI) pour suivre en temps réel les lignes, arrêts et
 perturbations du réseau Île-de-France Mobilités, avec Live Activities et
 notifications push pour les alertes de trafic.
 
+# Lien vers l'exemple de serveur : https://github.com/Donovan3692/transports-idf-server
+
 ## Avant de compiler
 
 Ce projet ne contient aucun secret : la clé de l'API PRIM reste côté
