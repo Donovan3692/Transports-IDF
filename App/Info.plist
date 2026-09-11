@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    
+    <!-- Localisation & accessibilité -->
+    <key>CFBundleDevelopmentRegion</key>
+    <string>fr</string>
+    
+    <key>CFBundleDisplayName</key>
+    <string>Transport IDF</string>
+    
+    <!-- Version de déploiement minimum iOS 17 pour @Observable + SwiftData -->
+    <!-- Passe à iOS 26 pour le vrai Liquid Glass -->
+    
+    <!-- Localisation GPS (obligatoire pour les arrêts proches) -->
+    <key>NSLocationWhenInUseUsageDescription</key>
+    <string>Transport IDF utilise ta position pour afficher les arrêts proches et estimer les temps de trajet.</string>
+    
+    <key>NSLocationAlwaysAndWhenInUseUsageDescription</key>
+    <string>Transport IDF utilise ta position en arrière-plan pour t'alerter des perturbations sur ton trajet habituel.</string>
+    
+    <!-- Notifications (alertes de départ) -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>fetch</string>
+        <string>remote-notification</string>
+    </array>
+    
+    <!-- Orientations supportées -->
+    <key>UISupportedInterfaceOrientations</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    
+    <key>UISupportedInterfaceOrientations~ipad</key>
+    <array>
+        <string>UIInterfaceOrientationPortrait</string>
+        <string>UIInterfaceOrientationPortraitUpsideDown</string>
+        <string>UIInterfaceOrientationLandscapeLeft</string>
+        <string>UIInterfaceOrientationLandscapeRight</string>
+    </array>
+    
+    <!-- App Transport Security (pour l'API PRIM) -->
+    <key>NSAppTransportSecurity</key>
+    <dict>
+        <key>NSAllowsArbitraryLoads</key>
+        <false/>
+        <key>NSExceptionDomains</key>
+        <dict>
+            <key>prim.transilien.com</key>
+            <dict>
+                <key>NSExceptionAllowsInsecureHTTPLoads</key>
+                <false/>
+                <key>NSExceptionMinimumTLSVersion</key>
+                <string>TLSv1.2</string>
+                <key>NSRequiresCertificateTransparency</key>
+                <false/>
+            </dict>
+        </dict>
+    </dict>
+    
+    <!-- Apparence -->
+    <key>UIUserInterfaceStyle</key>
+    <string>Automatic</string>
+    
+    <key>LSApplicationQueriesSchemes</key>
+    <array>
+        <string>maps</string>
+    </array>
+    
+</dict>
+</plist>

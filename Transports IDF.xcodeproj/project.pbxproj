@@ -1,0 +1,643 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		86D3748421599E3E9C8FE21D /* TransportsIDFWidgetExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 4017F2ED6CFC7403D75E173E /* TransportsIDFWidgetExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		9136682575250DEF91799E27 /* Core/JourneyActivityAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 846A32C3BB81E3C29B621792 /* Core/JourneyActivityAttributes.swift */; };
+		E3C165642FE9E56100872A75 /* sh:downloadLogos.sh in Resources */ = {isa = PBXBuildFile; fileRef = E3C165632FE9E56100872A75 /* sh:downloadLogos.sh */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D58E72E310275DFF6C15C0C8 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = E3D6A3192F916CAC0021639D /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 12DA86A78C49EA20E32684B2;
+			remoteInfo = TransportsIDFWidgetExtension;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		C59C0996DAEEE6F529A27976 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				86D3748421599E3E9C8FE21D /* TransportsIDFWidgetExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		4017F2ED6CFC7403D75E173E /* TransportsIDFWidgetExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = TransportsIDFWidgetExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		846A32C3BB81E3C29B621792 /* Core/JourneyActivityAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Core/JourneyActivityAttributes.swift; sourceTree = "<group>"; };
+		E3C165632FE9E56100872A75 /* sh:downloadLogos.sh */ = {isa = PBXFileReference; lastKnownFileType = text.script.sh; path = "sh:downloadLogos.sh"; sourceTree = "<group>"; };
+		E3D6A44B2F94033D0021639D /* Transports IDF.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = "Transports IDF.app"; sourceTree = BUILT_PRODUCTS_DIR; };
+		E3D6A44F2F9434A80021639D /* Transports-IDFM-Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist; path = "Transports-IDFM-Info.plist"; sourceTree = "<group>"; };
+		E3E5627D3036AA56000DD894 /* TransportsIDFWidgetExtension.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = TransportsIDFWidgetExtension.entitlements; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		47C462DDAED16DC0CF0B9CD7 /* Exceptions for "LiveActivityWidget" folder in "TransportsIDFWidgetExtension" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 12DA86A78C49EA20E32684B2 /* TransportsIDFWidgetExtension */;
+		};
+		E3D6A3B52F916E0D0021639D /* Exceptions for "Resources" folder in "Transports IDF" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				LineLogos/downloadLogos.sh,
+			);
+			target = E3D6A3202F916CAC0021639D /* Transports IDF */;
+		};
+		E3D6A44C2F9403D50021639D /* Exceptions for "App" folder in "Transports IDF" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = E3D6A3202F916CAC0021639D /* Transports IDF */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		2A0DF3DBE4D58FED8A728E7E /* LiveActivityWidget */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				47C462DDAED16DC0CF0B9CD7 /* Exceptions for "LiveActivityWidget" folder in "TransportsIDFWidgetExtension" target */,
+			);
+			path = LiveActivityWidget;
+			sourceTree = "<group>";
+		};
+		E3D6A3A52F916DE40021639D /* Services */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Services;
+			sourceTree = "<group>";
+		};
+		E3D6A3AB2F916DEC0021639D /* Models */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Models;
+			sourceTree = "<group>";
+		};
+		E3D6A3B32F916E0D0021639D /* Resources */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E3D6A3B52F916E0D0021639D /* Exceptions for "Resources" folder in "Transports IDF" target */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+		E3D6A3D22F916E230021639D /* Features */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Features;
+			sourceTree = "<group>";
+		};
+		E3D6A3DB2F916E250021639D /* Core */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Core;
+			sourceTree = "<group>";
+		};
+		E3D6A3E12F916E280021639D /* App */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E3D6A44C2F9403D50021639D /* Exceptions for "App" folder in "Transports IDF" target */,
+			);
+			path = App;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		4F7FD633DBDDE131CA3766E4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3D6A31E2F916CAC0021639D /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E35E99D3302B17A000CD25D6 /* Recovered References */ = {
+			isa = PBXGroup;
+			children = (
+				846A32C3BB81E3C29B621792 /* Core/JourneyActivityAttributes.swift */,
+			);
+			name = "Recovered References";
+			sourceTree = "<group>";
+		};
+		E3D6A3182F916CAC0021639D = {
+			isa = PBXGroup;
+			children = (
+				E3E5627D3036AA56000DD894 /* TransportsIDFWidgetExtension.entitlements */,
+				E3D6A44F2F9434A80021639D /* Transports-IDFM-Info.plist */,
+				E3D6A3E12F916E280021639D /* App */,
+				E3D6A3DB2F916E250021639D /* Core */,
+				E3D6A3D22F916E230021639D /* Features */,
+				E3D6A3AB2F916DEC0021639D /* Models */,
+				E3D6A3B32F916E0D0021639D /* Resources */,
+				E3D6A3A52F916DE40021639D /* Services */,
+				2A0DF3DBE4D58FED8A728E7E /* LiveActivityWidget */,
+				E3D6A44B2F94033D0021639D /* Transports IDF.app */,
+				4017F2ED6CFC7403D75E173E /* TransportsIDFWidgetExtension.appex */,
+				E3C165632FE9E56100872A75 /* sh:downloadLogos.sh */,
+				E35E99D3302B17A000CD25D6 /* Recovered References */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		12DA86A78C49EA20E32684B2 /* TransportsIDFWidgetExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A518F32CF21449273D7CEE9D /* Build configuration list for PBXNativeTarget "TransportsIDFWidgetExtension" */;
+			buildPhases = (
+				B97706CA828BCA0385813DBA /* Sources */,
+				4F7FD633DBDDE131CA3766E4 /* Frameworks */,
+				6EAAC8D82F01B7210760474F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				2A0DF3DBE4D58FED8A728E7E /* LiveActivityWidget */,
+			);
+			name = TransportsIDFWidgetExtension;
+			packageProductDependencies = (
+			);
+			productName = TransportsIDFWidgetExtension;
+			productReference = 4017F2ED6CFC7403D75E173E /* TransportsIDFWidgetExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		E3D6A3202F916CAC0021639D /* Transports IDF */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E3D6A32C2F916CAD0021639D /* Build configuration list for PBXNativeTarget "Transports IDF" */;
+			buildPhases = (
+				E3D6A31D2F916CAC0021639D /* Sources */,
+				E3D6A31E2F916CAC0021639D /* Frameworks */,
+				E3D6A31F2F916CAC0021639D /* Resources */,
+				C59C0996DAEEE6F529A27976 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				5D2CCE8038A39D5E0853964B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				E3D6A3A52F916DE40021639D /* Services */,
+				E3D6A3AB2F916DEC0021639D /* Models */,
+				E3D6A3B32F916E0D0021639D /* Resources */,
+				E3D6A3D22F916E230021639D /* Features */,
+				E3D6A3DB2F916E250021639D /* Core */,
+				E3D6A3E12F916E280021639D /* App */,
+			);
+			name = "Transports IDF";
+			packageProductDependencies = (
+			);
+			productName = "Transports IDFM";
+			productReference = E3D6A44B2F94033D0021639D /* Transports IDF.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E3D6A3192F916CAC0021639D /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2650;
+				LastUpgradeCheck = 2700;
+				TargetAttributes = {
+					12DA86A78C49EA20E32684B2 = {
+						CreatedOnToolsVersion = 26.5;
+					};
+					E3D6A3202F916CAC0021639D = {
+						CreatedOnToolsVersion = 26.5;
+						LastSwiftMigration = 2650;
+					};
+				};
+			};
+			buildConfigurationList = E3D6A31C2F916CAC0021639D /* Build configuration list for PBXProject "Transports IDF" */;
+			developmentRegion = fr;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+				fr,
+			);
+			mainGroup = E3D6A3182F916CAC0021639D;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = E3D6A3182F916CAC0021639D;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E3D6A3202F916CAC0021639D /* Transports IDF */,
+				12DA86A78C49EA20E32684B2 /* TransportsIDFWidgetExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6EAAC8D82F01B7210760474F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3D6A31F2F916CAC0021639D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				E3C165642FE9E56100872A75 /* sh:downloadLogos.sh in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		B97706CA828BCA0385813DBA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				9136682575250DEF91799E27 /* Core/JourneyActivityAttributes.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		E3D6A31D2F916CAC0021639D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		5D2CCE8038A39D5E0853964B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 12DA86A78C49EA20E32684B2 /* TransportsIDFWidgetExtension */;
+			targetProxy = D58E72E310275DFF6C15C0C8 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		30877432D1026706D7E805DA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = TransportsIDFWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 27.1.0;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = YOUR_TEAM_ID;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LiveActivityWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Live Activity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.\n";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "L'app a besoin de votre position pour afficher les stations ou arrêts autour de vous.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 27.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dono.Transports-IDF.TransportsIDFLiveActivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Live Activity";
+				SKIP_INSTALL = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C826A6FCE48478DCB74F2134 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = TransportsIDFWidgetExtension.entitlements;
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 27.1.0;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = YOUR_TEAM_ID;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = LiveActivityWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "Live Activity";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.\n";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "L'app a besoin de votre position pour afficher les stations ou arrêts autour de vous.";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				MARKETING_VERSION = 27.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dono.Transports-IDF.TransportsIDFLiveActivity";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = "Live Activity";
+				SKIP_INSTALL = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E3D6A32A2F916CAD0021639D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.\n";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "L'app a besoin de votre position pour afficher les stations ou arrêts autour de vous.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_PRECOMPILE_BRIDGING_HEADER = NO;
+			};
+			name = Debug;
+		};
+		E3D6A32B2F916CAD0021639D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = YOUR_TEAM_ID;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.\n";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "L'app a besoin de votre position pour afficher les stations ou arrêts autour de vous.";
+				IPHONEOS_DEPLOYMENT_TARGET = "$(RECOMMENDED_IPHONEOS_DEPLOYMENT_TARGET)";
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_INSTALL_OBJC_HEADER = NO;
+				SWIFT_PRECOMPILE_BRIDGING_HEADER = NO;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E3D6A32D2F916CAD0021639D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "Transports IDF.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 27.1.0;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = YOUR_TEAM_ID;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Transports-IDFM-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Transports IDF";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "L'app a besoin de votre position, même si elle est fermée, pour vous alerter quand vous arrivez à votre station ou arrêt.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.\n";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "L'app a besoin de votre position pour afficher les stations ou arrêts autour de vous.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 27.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dono.Transports-IDF";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = TestFlight;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E3D6A32E2F916CAD0021639D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_ENTITLEMENTS = "Transports IDF.entitlements";
+				CODE_SIGN_IDENTITY = "Apple Development";
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Distribution";
+				CODE_SIGN_STYLE = Manual;
+				CURRENT_PROJECT_VERSION = 27.1.0;
+				DEVELOPMENT_TEAM = "";
+				"DEVELOPMENT_TEAM[sdk=iphoneos*]" = YOUR_TEAM_ID;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "Transports-IDFM-Info.plist";
+				INFOPLIST_KEY_CFBundleDisplayName = "Transports IDF";
+				INFOPLIST_KEY_ITSAppUsesNonExemptEncryption = NO;
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.navigation";
+				INFOPLIST_KEY_NSLocationAlwaysAndWhenInUseUsageDescription = "L'app a besoin de votre position, même si elle est fermée, pour vous alerter quand vous arrivez à votre station ou arrêt.";
+				INFOPLIST_KEY_NSLocationAlwaysUsageDescription = "L'app a besoin de votre position même fermée pour vous alerter quand vous arrivez à votre station ou arrêt.\n";
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "L'app a besoin de votre position pour afficher les stations ou arrêts autour de vous.";
+				INFOPLIST_KEY_NSSupportsLiveActivities = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations = "UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 27.1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.dono.Transports-IDF";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				PROVISIONING_PROFILE_SPECIFIER = "";
+				"PROVISIONING_PROFILE_SPECIFIER[sdk=iphoneos*]" = TestFlight;
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A518F32CF21449273D7CEE9D /* Build configuration list for PBXNativeTarget "TransportsIDFWidgetExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				30877432D1026706D7E805DA /* Debug */,
+				C826A6FCE48478DCB74F2134 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E3D6A31C2F916CAC0021639D /* Build configuration list for PBXProject "Transports IDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3D6A32A2F916CAD0021639D /* Debug */,
+				E3D6A32B2F916CAD0021639D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E3D6A32C2F916CAD0021639D /* Build configuration list for PBXNativeTarget "Transports IDF" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E3D6A32D2F916CAD0021639D /* Debug */,
+				E3D6A32E2F916CAD0021639D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E3D6A3192F916CAC0021639D /* Project object */;
+}
