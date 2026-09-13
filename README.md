@@ -38,3 +38,6 @@ propre serveur.
 ## Licence
 
 Ce projet est distribué sous licence MIT — voir `LICENSE`.
+
+## Confidentialité
+https://github.com/Donovan3692/transports-idf-confidentialite
